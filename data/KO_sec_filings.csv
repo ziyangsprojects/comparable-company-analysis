@@ -1,0 +1,6 @@
+accession,cik,form_type,filing_date,report_date,fiscal_year,fiscal_period,primary_document,sec_url,xbrl_available
+0001628280-26-010047,21344,10-K,2026-02-20,2025-12-31,2025,FY,ko-20251231.htm,https://www.sec.gov/Archives/edgar/data/21344/0001628280-26-010047-index.html,True
+0000021344-25-000011,21344,10-K,2025-02-20,2024-12-31,2024,FY,ko-20241231.htm,https://www.sec.gov/Archives/edgar/data/21344/0000021344-25-000011-index.html,True
+0000021344-24-000009,21344,10-K,2024-02-20,2023-12-31,2023,FY,ko-20231231.htm,https://www.sec.gov/Archives/edgar/data/21344/0000021344-24-000009-index.html,True
+0000021344-23-000011,21344,10-K,2023-02-21,2022-12-31,2022,FY,ko-20221231.htm,https://www.sec.gov/Archives/edgar/data/21344/0000021344-23-000011-index.html,True
+0000021344-22-000009,21344,10-K,2022-02-22,2021-12-31,2021,FY,ko-20211231.htm,https://www.sec.gov/Archives/edgar/data/21344/0000021344-22-000009-index.html,True

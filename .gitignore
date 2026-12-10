@@ -1,0 +1,16 @@
+# macOS and Office temporary files
+.DS_Store
+~$*.xlsx
+
+# Local development and verification artifacts
+work/
+*_recalc_verify.xlsx/
+data/*.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editors
+.vscode/
+.idea/
